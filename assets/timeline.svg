@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Career timeline</title>
+  <desc id="d">Feb 2021 Associate Engineer at Infuse, intern to full-time. Jul 2022 Software Engineer, led a 5-engineer team. Jul 2024 Senior Engineer and Lead at Infuse. Dec 2025 Senior Engineer at Zeno, EV infrastructure, current. Promoted 3 times in under 5 years, remote since 2021.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#141B24" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .dt{font-size:11px;fill:#6B7888;letter-spacing:1px}
+    .rl{font-size:13px;fill:#E6EDF3;font-weight:700}
+    .co{font-size:11px;fill:#8B98A9}
+  </style>
+
+  <rect width="1000" height="200" rx="16" fill="#0A0E14"/>
+  <rect width="1000" height="200" rx="16" fill="url(#grid)" opacity=".6"/>
+  <rect x=".5" y=".5" width="999" height="199" rx="15.5" fill="none" stroke="#1F2937"/>
+
+  <text x="40" y="40" class="mono" font-size="11" fill="#6B7888" letter-spacing="1.5">PATH · PROMOTED 3× IN UNDER 5 YEARS · REMOTE THROUGHOUT</text>
+
+  <line x1="110" y1="110" x2="880" y2="110" stroke="#1F2937" stroke-width="2"/>
+  <line x1="110" y1="110" x2="880" y2="110" stroke="#3DDC97" stroke-width="2" stroke-dasharray="770" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" values="770;0" dur="2.4s" calcMode="spline" keyTimes="0;1" keySplines=".4 0 .2 1"/>
+  </line>
+
+  <g>
+    <text x="110" y="88" text-anchor="middle" class="mono dt">FEB 2021</text>
+    <circle cx="110" cy="110" r="7" fill="#0A0E14" stroke="#3DDC97" stroke-width="2"/>
+    <text x="110" y="142" text-anchor="middle" class="mono rl">Associate Engineer</text>
+    <text x="110" y="162" text-anchor="middle" class="mono co">Infuse · intern → full-time</text>
+  </g>
+
+  <g opacity="1">
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;.246;.336" dur="2.8s"/>
+    <text x="332" y="88" text-anchor="middle" class="mono dt">JUL 2022</text>
+    <circle cx="332" cy="110" r="7" fill="#0A0E14" stroke="#3DDC97" stroke-width="2"/>
+    <text x="332" y="142" text-anchor="middle" class="mono rl">Software Engineer</text>
+    <text x="332" y="162" text-anchor="middle" class="mono co">led 5-engineer team</text>
+  </g>
+
+  <g opacity="1">
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;.6;.689" dur="2.8s"/>
+    <text x="650" y="88" text-anchor="middle" class="mono dt">JUL 2024</text>
+    <circle cx="650" cy="110" r="7" fill="#0A0E14" stroke="#3DDC97" stroke-width="2"/>
+    <text x="650" y="142" text-anchor="middle" class="mono rl">Senior Engineer &amp; Lead</text>
+    <text x="650" y="162" text-anchor="middle" class="mono co">Infuse · UMAI platform</text>
+  </g>
+
+  <g opacity="1">
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;.857;.946" dur="2.8s"/>
+    <text x="880" y="88" text-anchor="middle" class="mono dt" fill="#3DDC97" style="fill:#3DDC97">DEC 2025 · NOW</text>
+    <circle cx="880" cy="110" r="7" fill="none" stroke="#3DDC97" stroke-width="2">
+      <animate attributeName="r" values="7;18" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".7;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="880" cy="110" r="7" fill="#3DDC97"/>
+    <text x="880" y="142" text-anchor="middle" class="mono rl">Senior Engineer</text>
+    <text x="880" y="162" text-anchor="middle" class="mono co">Zeno · EV infrastructure</text>
+  </g>
+</svg>

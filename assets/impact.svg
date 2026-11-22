@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 452" width="1000" height="452" role="img" aria-labelledby="t d">
+  <title id="t">Production impact, before and after</title>
+  <desc id="d">Swap-auth CPU 40% to 1.1% (minus 97%). Event-loop stall 7,659 ms to 16 ms (minus 99.8%). Push notification send time 42.8 times faster. Device-config drift 51 devices to 1. Batch job 60 min to 15 min (minus 75%). SLA compliance 30% to 85%.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#141B24" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .lbl{font-size:13.5px;fill:#E6EDF3}
+    .sub{font-size:11px;fill:#6B7888}
+    .trk{fill:#121923}
+    .bef{fill:#F5A524;fill-opacity:.8}
+    .aft{fill:#3DDC97}
+    .bv{font-size:12px;fill:#F5A524}
+    .av{font-size:12px;fill:#3DDC97;font-weight:700}
+    .dl{font-size:17px;fill:#3DDC97;font-weight:700}
+  </style>
+
+  <rect width="1000" height="452" rx="16" fill="#0A0E14"/>
+  <rect width="1000" height="452" rx="16" fill="url(#grid)" opacity=".6"/>
+  <rect x=".5" y=".5" width="999" height="451" rx="15.5" fill="none" stroke="#1F2937"/>
+
+  <text x="40" y="44" class="mono" font-size="11" fill="#6B7888" letter-spacing="1.5">PRODUCTION IMPACT · MEASURED, NOT ESTIMATED</text>
+  <rect x="726" y="35" width="10" height="10" rx="2" class="bef"/><text x="742" y="44" class="mono" font-size="11" fill="#8B98A9">before</text>
+  <rect x="800" y="35" width="10" height="10" rx="2" class="aft"/><text x="816" y="44" class="mono" font-size="11" fill="#8B98A9">after</text>
+  <text x="960" y="44" text-anchor="end" class="mono" font-size="11" fill="#6B7888">lower is better</text>
+  <line x1="40" y1="60" x2="960" y2="60" stroke="#1F2937"/>
+
+  <!-- row template: y0 = 80 + i*60 ; bars x=300..800 -->
+  <g transform="translate(0,80)">
+    <text x="40" y="18" class="mono lbl">swap-auth CPU (avg)</text>
+    <text x="40" y="36" class="mono sub">Zeno · authorizes every swap</text>
+    <rect x="300" y="6" width="500" height="10" rx="3" class="trk"/><rect x="300" y="6" width="500" height="10" rx="3" class="bef"/>
+    <rect x="300" y="24" width="500" height="10" rx="3" class="trk"/>
+    <rect x="300" y="24" width="14" height="10" rx="3" class="aft"><animate attributeName="width" values="500;500;14" keyTimes="0;.14;1" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" dur="2.2s"/></rect>
+    <text x="815" y="16" class="mono bv">40%</text>
+    <text x="815" y="34" class="mono av">1.1%<animate attributeName="opacity" values="0;0;1" keyTimes="0;.75;1" dur="2.2s"/></text>
+    <text x="960" y="28" text-anchor="end" class="mono dl">−97%</text>
+  </g>
+
+  <g transform="translate(0,140)">
+    <text x="40" y="18" class="mono lbl">event-loop stall</text>
+    <text x="40" y="36" class="mono sub">Zeno · push-notification service</text>
+    <rect x="300" y="6" width="500" height="10" rx="3" class="bef"/>
+    <rect x="300" y="24" width="500" height="10" rx="3" class="trk"/>
+    <rect x="300" y="24" width="4" height="10" rx="2" class="aft"><animate attributeName="width" values="500;500;4" keyTimes="0;.2;1" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" dur="2.3s"/></rect>
+    <text x="815" y="16" class="mono bv">7,659 ms</text>
+    <text x="815" y="34" class="mono av">16 ms<animate attributeName="opacity" values="0;0;1" keyTimes="0;.75;1" dur="2.3s"/></text>
+    <text x="960" y="28" text-anchor="end" class="mono dl">−99.8%</text>
+  </g>
+
+  <g transform="translate(0,200)">
+    <text x="40" y="18" class="mono lbl">push send time</text>
+    <text x="40" y="36" class="mono sub">Zeno · shared auth + HTTP session</text>
+    <rect x="300" y="6" width="500" height="10" rx="3" class="bef"/>
+    <rect x="300" y="24" width="500" height="10" rx="3" class="trk"/>
+    <rect x="300" y="24" width="12" height="10" rx="3" class="aft"><animate attributeName="width" values="500;500;12" keyTimes="0;.26;1" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" dur="2.4s"/></rect>
+    <text x="815" y="16" class="mono bv">1.0</text>
+    <text x="815" y="34" class="mono av">0.023<animate attributeName="opacity" values="0;0;1" keyTimes="0;.75;1" dur="2.4s"/></text>
+    <text x="960" y="28" text-anchor="end" class="mono dl">42.8×</text>
+  </g>
+
+  <g transform="translate(0,260)">
+    <text x="40" y="18" class="mono lbl">device-config drift</text>
+    <text x="40" y="36" class="mono sub">Zeno · billing ↔ IoT split-brain</text>
+    <rect x="300" y="6" width="500" height="10" rx="3" class="bef"/>
+    <rect x="300" y="24" width="500" height="10" rx="3" class="trk"/>
+    <rect x="300" y="24" width="10" height="10" rx="3" class="aft"><animate attributeName="width" values="500;500;10" keyTimes="0;.31;1" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" dur="2.5s"/></rect>
+    <text x="815" y="16" class="mono bv">51 devices</text>
+    <text x="815" y="34" class="mono av">1 device<animate attributeName="opacity" values="0;0;1" keyTimes="0;.75;1" dur="2.5s"/></text>
+    <text x="960" y="28" text-anchor="end" class="mono dl">−98%</text>
+  </g>
+
+  <g transform="translate(0,320)">
+    <text x="40" y="18" class="mono lbl">batch job runtime</text>
+    <text x="40" y="36" class="mono sub">Infuse · asyncio re-engineering</text>
+    <rect x="300" y="6" width="500" height="10" rx="3" class="bef"/>
+    <rect x="300" y="24" width="500" height="10" rx="3" class="trk"/>
+    <rect x="300" y="24" width="125" height="10" rx="3" class="aft"><animate attributeName="width" values="500;500;125" keyTimes="0;.35;1" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" dur="2.6s"/></rect>
+    <text x="815" y="16" class="mono bv">60 min</text>
+    <text x="815" y="34" class="mono av">15 min<animate attributeName="opacity" values="0;0;1" keyTimes="0;.75;1" dur="2.6s"/></text>
+    <text x="960" y="28" text-anchor="end" class="mono dl">−75%</text>
+  </g>
+
+  <g transform="translate(0,380)">
+    <text x="40" y="18" class="mono lbl">SLA compliance ↑</text>
+    <text x="40" y="36" class="mono sub">Infuse · led 5-engineer team, 3 months</text>
+    <rect x="300" y="6" width="500" height="10" rx="3" class="trk"/><rect x="300" y="6" width="176" height="10" rx="3" class="bef"/>
+    <rect x="300" y="24" width="500" height="10" rx="3" class="trk"/>
+    <rect x="300" y="24" width="500" height="10" rx="3" class="aft"><animate attributeName="width" values="176;176;500" keyTimes="0;.38;1" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" dur="2.7s"/></rect>
+    <text x="815" y="16" class="mono bv">30%</text>
+    <text x="815" y="34" class="mono av">85%<animate attributeName="opacity" values="0;0;1" keyTimes="0;.75;1" dur="2.7s"/></text>
+    <text x="960" y="28" text-anchor="end" class="mono dl">+55pp</text>
+  </g>
+</svg>
