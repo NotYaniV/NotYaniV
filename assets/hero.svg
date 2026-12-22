@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-labelledby="t d">
-  <title id="t">Vinay Prabhu, Senior Backend Engineer</title>
-  <desc id="d">Animated banner. Senior Backend Engineer, Python, Go, AWS, distributed systems. Open to remote roles, remote since 2021, Goa India UTC+5:30. Live topology diagram: 2,000+ e-bikes and 180+ swap stations feed the swap-auth service (CPU cut from 40% to 1.1%), which feeds billing and a fraud engine built from zero.</desc>
+  <title id="t">Vinay Prabhu, Senior Software Engineer, Platform</title>
+  <desc id="d">Animated banner. Senior Software Engineer, Platform. Python, Go, Java, AWS, Kubernetes. Open to remote roles as a contractor or through an EOR, remote since 2021, Goa India UTC+5:30. Live topology diagram: 2,000+ e-bikes and 180+ swap stations feed the swap-auth service (CPU cut from 40% to 1.1%), which feeds billing and a fraud engine built from zero.</desc>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#141B24" stroke-width="1"/>
@@ -51,24 +51,24 @@
   <g opacity="1">
     <animate attributeName="opacity" values="0;0;1" keyTimes="0;.55;1" dur="1.8s"/>
     <text x="46" y="140" class="sans" font-size="54" font-weight="700" fill="#E6EDF3" letter-spacing="-1">Vinay Prabhu</text>
-    <text x="48" y="180" class="sans" font-size="22" fill="#C9D4E0">Senior Backend Engineer</text>
-    <text x="48" y="210" class="mono" font-size="14" fill="#8B98A9">Python · Go · AWS · distributed systems</text>
+    <text x="48" y="180" class="sans" font-size="22" fill="#C9D4E0">Senior Software Engineer, Platform</text>
+    <text x="48" y="210" class="mono" font-size="14" fill="#8B98A9">Python · Go · Java · AWS · Kubernetes · distributed systems</text>
 
-    <rect x="48" y="238" width="322" height="34" rx="17" fill="#0E1D17" stroke="#1E4D38"/>
+    <rect x="48" y="238" width="382" height="34" rx="17" fill="#0E1D17" stroke="#1E4D38"/>
     <circle cx="68" cy="255" r="5" fill="none" stroke="#3DDC97" stroke-width="2">
       <animate attributeName="r" values="5;15" dur="2s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values=".7;0" dur="2s" repeatCount="indefinite"/>
     </circle>
     <circle cx="68" cy="255" r="5" fill="#3DDC97"/>
-    <text x="84" y="260" class="mono" font-size="13" font-weight="700" fill="#3DDC97" letter-spacing=".5">OPEN TO REMOTE ROLES · SINCE 2021</text>
-    <text x="48" y="304" class="mono" font-size="12.5" fill="#6B7888">Goa, India · UTC+5:30 · US-East mornings + full EU day</text>
+    <text x="84" y="260" class="mono" font-size="13" font-weight="700" fill="#3DDC97" letter-spacing=".5">OPEN TO REMOTE ROLES · CONTRACTOR OR EOR</text>
+    <text x="48" y="304" class="mono" font-size="12.5" fill="#6B7888">Remote since 2021 · UTC+5:30 · US-East mornings + full EU day</text>
   </g>
 
   <!-- live topology -->
   <circle cx="566" cy="58" r="3.5" fill="#3DDC97">
     <animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/>
   </circle>
-  <text x="578" y="62" class="mono" font-size="11" fill="#6B7888" letter-spacing="1">LIVE TOPOLOGY · 2,200+ SWAPS/DAY</text>
+  <text x="578" y="62" class="mono" font-size="11" fill="#6B7888" letter-spacing="1">LIVE TOPOLOGY · 2,500+ SWAPS/DAY</text>
 
   <use xlink:href="#p1" class="edge"/><use xlink:href="#p2" class="edge"/>
   <use xlink:href="#p3" class="edge"/><use xlink:href="#p4" class="edge"/>

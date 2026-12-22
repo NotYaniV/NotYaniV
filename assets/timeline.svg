@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-labelledby="t d">
   <title id="t">Career timeline</title>
-  <desc id="d">Feb 2021 Associate Engineer at Infuse, intern to full-time. Jul 2022 Software Engineer, led a 5-engineer team. Jul 2024 Senior Engineer and Lead at Infuse. Dec 2025 Senior Engineer at Zeno, EV infrastructure, current. Promoted 3 times in under 5 years, remote since 2021.</desc>
+  <desc id="d">Feb 2021 Associate Engineer at Infuse, intern to full-time. Jul 2022 Software Engineer, led a 5-engineer team. Jul 2024 Senior Engineer and Lead at Infuse. Dec 2025 Senior Software Engineer, Platform at Zeno, EV infrastructure, current. Promoted 3 times in under 5 years, remote since 2021.</desc>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#141B24" stroke-width="1"/>
@@ -55,7 +55,7 @@
       <animate attributeName="opacity" values=".7;0" dur="2s" repeatCount="indefinite"/>
     </circle>
     <circle cx="880" cy="110" r="7" fill="#3DDC97"/>
-    <text x="880" y="142" text-anchor="middle" class="mono rl">Senior Engineer</text>
+    <text x="880" y="142" text-anchor="middle" class="mono rl">Senior Engineer, Platform</text>
     <text x="880" y="162" text-anchor="middle" class="mono co">Zeno · EV infrastructure</text>
   </g>
 </svg>
